@@ -547,7 +547,7 @@
 
   </div>
 
-  <div class="footer">The Greats · From Good to Great · Área de Marketing · v-q4-nov26h</div>
+  <div class="footer">The Greats · From Good to Great · Área de Marketing · v-q4-dic01</div>
 </div>
 
 <script>
@@ -587,8 +587,8 @@
   // KPIs con "dato pendiente" por periodo y área (1 = KPI 1, 2 = KPI 2, 3 = KPI 3).
   // Se muestran en 0 con la anotación "dato pendiente".
   const KPI_PENDIENTE = {
-    Q3: { 'BALANCED':[1], 'INNOV':[1,2,3], 'CULTURE':[3], 'GROWTH':[3], 'EVENTOS':[2,3], 'SPORTS':[2,3] },
-    Q4: { 'BALANCED':[1], 'CORE BRANDS':[1,2], 'PREMIUM':[1,2], 'INSIGHTS':[2], 'INNOV':[1,2,3], 'DTC':[1,2,3],
+    Q3: { 'BALANCED':[1], 'INNOV':[1,2], 'CULTURE':[3], 'GROWTH':[3], 'EVENTOS':[2,3], 'SPORTS':[2,3] },
+    Q4: { 'BALANCED':[1], 'CORE BRANDS':[1,2], 'PREMIUM':[1,2], 'INSIGHTS':[2], 'INNOV':[1,2], 'DTC':[1,2,3],
           'CREATIVIDAD':[1,2,3], 'CULTURE':[1,3], 'CONNECTIONS':[1,3], 'GROWTH':[1,2,3], 'EVENTOS':[1,2,3], 'SPORTS':[1,2,3] }
   };
   function kpiPendiente(period, area, n) {
@@ -740,7 +740,7 @@
   async function loadData() {
     // Datos generados desde "The Greats - Datos Q3/Q4.xlsx" (Performer y Learner recalculados desde valores crudos)
     PERIODS.Q3.data = [
-        {name:"ALEJANDRA CARVAJALINO",area:"INNOVATIONS & VALUE CREATION",layer:"L4",perf_score:0,learn_score:31,spirit_noms:0,kpi1:0,kpi2:0,kpi3:0,academy:0,univ:50,consumer:25,tech:17},
+        {name:"ALEJANDRA CARVAJALINO",area:"INNOVATIONS & VALUE CREATION",layer:"L4",perf_score:32,learn_score:31,spirit_noms:0,kpi1:0,kpi2:0,kpi3:95,academy:0,univ:50,consumer:25,tech:17},
         {name:"ALEJANDRA RICAURTE",area:"GROWTH & MEDIA",layer:"L5",perf_score:72,learn_score:6,spirit_noms:0,kpi1:103,kpi2:114,kpi3:0,academy:0,univ:0,consumer:0,tech:17},
         {name:"ALEJANDRA SIERRA OSPINA",area:"BALANCED, NABS & BEYOND BRANDS",layer:"L4",perf_score:88,learn_score:14,spirit_noms:0,kpi1:0,kpi2:110,kpi3:153,academy:0,univ:0,consumer:25,tech:17},
         {name:"ALEJANDRO LOTTA",area:"CORE BRANDS",layer:"L3",perf_score:102,learn_score:53,spirit_noms:0,kpi1:100,kpi2:101,kpi3:104,academy:0,univ:100,consumer:19,tech:40},
@@ -759,7 +759,7 @@
         {name:"CARLOS LEZAMA",area:"CREATIVIDAD",layer:"L5",perf_score:77,learn_score:6,spirit_noms:0,kpi1:103,kpi2:67,kpi3:60,academy:0,univ:0,consumer:0,tech:17},
         {name:"CARLOS MOJICA",area:"PREMIUM BRANDS & HE",layer:"L5",perf_score:101,learn_score:6,spirit_noms:0,kpi1:99,kpi2:100,kpi3:105,academy:0,univ:0,consumer:0,tech:17},
         {name:"CAROLINA UBATE GONZALEZ",area:"CULTURE & CAPABILITIES",layer:"L5",perf_score:46,learn_score:40,spirit_noms:0,kpi1:103,kpi2:35,kpi3:0,academy:0,univ:100,consumer:0,tech:17},
-        {name:"CATALINA BOTERO",area:"INNOVATIONS & VALUE CREATION",layer:"L3",perf_score:0,learn_score:6,spirit_noms:0,kpi1:0,kpi2:0,kpi3:0,academy:0,univ:0,consumer:0,tech:17},
+        {name:"CATALINA BOTERO",area:"INNOVATIONS & VALUE CREATION",layer:"L3",perf_score:32,learn_score:6,spirit_noms:0,kpi1:0,kpi2:0,kpi3:95,academy:0,univ:0,consumer:0,tech:17},
         {name:"CESAR VALENCIA RIAÑO",area:"DTC - OPERACIONES DTC",layer:"L6",perf_score:136,learn_score:6,spirit_noms:0,kpi1:114,kpi2:101,kpi3:194,academy:0,univ:0,consumer:0,tech:17},
         {name:"CRISTIAN GARZON MARTINEZ",area:"INSIGHTS & PORTFOLIO",layer:"L4",perf_score:83,learn_score:10,spirit_noms:0,kpi1:109,kpi2:127,kpi3:12,academy:0,univ:0,consumer:12,tech:17},
         {name:"DANIEL GRISALES ESPINOSA",area:"INSIGHTS & PORTFOLIO",layer:"L5",perf_score:104,learn_score:47,spirit_noms:0,kpi1:109,kpi2:127,kpi3:75,academy:0,univ:50,consumer:75,tech:17},
@@ -838,7 +838,7 @@
         {name:"NANCY LARIOS",area:"PREMIUM BRANDS & HE",layer:"L5",perf_score:101,learn_score:6,spirit_noms:0,kpi1:99,kpi2:100,kpi3:105,academy:0,univ:0,consumer:0,tech:17},
         {name:"NATALIA AGUIRRE",area:"CORE BRANDS",layer:"L4",perf_score:102,learn_score:16,spirit_noms:0,kpi1:100,kpi2:101,kpi3:104,academy:0,univ:0,consumer:30,tech:17},
         {name:"NATALIA ARIAS",area:"DTC - GROWTH",layer:"L5",perf_score:136,learn_score:6,spirit_noms:0,kpi1:114,kpi2:101,kpi3:194,academy:0,univ:0,consumer:0,tech:17},
-        {name:"NATALIA GOMEZ",area:"INNOVATIONS & VALUE CREATION",layer:"L4",perf_score:0,learn_score:21,spirit_noms:0,kpi1:0,kpi2:0,kpi3:0,academy:0,univ:0,consumer:47,tech:17},
+        {name:"NATALIA GOMEZ",area:"INNOVATIONS & VALUE CREATION",layer:"L4",perf_score:32,learn_score:21,spirit_noms:0,kpi1:0,kpi2:0,kpi3:95,academy:0,univ:0,consumer:47,tech:17},
         {name:"NATALIA LOPEZ",area:"PREMIUM BRANDS & HE",layer:"L5",perf_score:101,learn_score:6,spirit_noms:0,kpi1:99,kpi2:100,kpi3:105,academy:0,univ:0,consumer:0,tech:17},
         {name:"NATALIA PEREZ",area:"CULTURE & CAPABILITIES",layer:"L4",perf_score:46,learn_score:44,spirit_noms:1,kpi1:103,kpi2:35,kpi3:0,academy:0,univ:100,consumer:12,tech:17},
         {name:"NATHALIA OCAMPO",area:"PREMIUM BRANDS & HE",layer:"L5",perf_score:101,learn_score:6,spirit_noms:0,kpi1:99,kpi2:100,kpi3:105,academy:0,univ:0,consumer:0,tech:17},
@@ -870,7 +870,7 @@
         {name:"YENNEFITH GALVEZ",area:"GROWTH & MEDIA",layer:"L5",perf_score:72,learn_score:41,spirit_noms:0,kpi1:103,kpi2:114,kpi3:0,academy:0,univ:100,consumer:4,tech:17}
       ];
     PERIODS.Q4.data = [
-        {name:"ALEJANDRA CARVAJALINO",area:"INNOVATIONS & VALUE CREATION",layer:"L4",perf_score:0,learn_score:25,spirit_noms:0,kpi1:0,kpi2:0,kpi3:0,academy:100,univ:0,consumer:0,tech:0},
+        {name:"ALEJANDRA CARVAJALINO",area:"INNOVATIONS & VALUE CREATION",layer:"L4",perf_score:33,learn_score:25,spirit_noms:0,kpi1:0,kpi2:0,kpi3:99,academy:100,univ:0,consumer:0,tech:0},
         {name:"ALEJANDRA RICAURTE",area:"GROWTH & MEDIA",layer:"L5",perf_score:0,learn_score:25,spirit_noms:0,kpi1:0,kpi2:0,kpi3:0,academy:100,univ:0,consumer:0,tech:0},
         {name:"ALEJANDRA SIERRA OSPINA",area:"BALANCED, NABS & BEYOND BRANDS",layer:"L4",perf_score:90,learn_score:56,spirit_noms:0,kpi1:0,kpi2:105,kpi3:166,academy:100,univ:100,consumer:23,tech:0},
         {name:"ALEJANDRO LOTTA",area:"DL + CONNECTIONS",layer:"L3",perf_score:13,learn_score:51,spirit_noms:0,kpi1:0,kpi2:40,kpi3:0,academy:100,univ:100,consumer:0,tech:5},
@@ -889,7 +889,7 @@
         {name:"CARLOS LEZAMA",area:"CREATIVIDAD",layer:"L5",perf_score:0,learn_score:25,spirit_noms:0,kpi1:0,kpi2:0,kpi3:0,academy:100,univ:0,consumer:0,tech:0},
         {name:"CARLOS MOJICA",area:"PREMIUM BRANDS & HE",layer:"L5",perf_score:35,learn_score:25,spirit_noms:0,kpi1:0,kpi2:0,kpi3:106,academy:100,univ:0,consumer:0,tech:0},
         {name:"CAROLINA UBATE GONZALEZ",area:"CULTURE & CAPABILITIES",layer:"L5",perf_score:13,learn_score:75,spirit_noms:0,kpi1:0,kpi2:40,kpi3:0,academy:100,univ:100,consumer:0,tech:100},
-        {name:"CATALINA BOTERO",area:"INNOVATIONS & VALUE CREATION",layer:"L3",perf_score:0,learn_score:10,spirit_noms:0,kpi1:0,kpi2:0,kpi3:0,academy:35,univ:0,consumer:0,tech:3},
+        {name:"CATALINA BOTERO",area:"INNOVATIONS & VALUE CREATION",layer:"L3",perf_score:33,learn_score:10,spirit_noms:0,kpi1:0,kpi2:0,kpi3:99,academy:35,univ:0,consumer:0,tech:3},
         {name:"CESAR VALENCIA RIAÑO",area:"DTC - OPERACIONES DTC",layer:"L6",perf_score:0,learn_score:25,spirit_noms:0,kpi1:0,kpi2:0,kpi3:0,academy:100,univ:0,consumer:0,tech:0},
         {name:"CRISTIAN GARZON MARTINEZ",area:"INSIGHTS & PORTFOLIO",layer:"L4",perf_score:37,learn_score:25,spirit_noms:0,kpi1:112,kpi2:0,kpi3:0,academy:100,univ:0,consumer:0,tech:0},
         {name:"DANIEL GRISALES ESPINOSA",area:"INSIGHTS & PORTFOLIO",layer:"L5",perf_score:41,learn_score:28,spirit_noms:0,kpi1:112,kpi2:0,kpi3:12,academy:100,univ:0,consumer:12,tech:0},
@@ -968,7 +968,7 @@
         {name:"NANCY LARIOS",area:"PREMIUM BRANDS & HE",layer:"L5",perf_score:35,learn_score:19,spirit_noms:0,kpi1:0,kpi2:0,kpi3:106,academy:77,univ:0,consumer:0,tech:0},
         {name:"NATALIA AGUIRRE",area:"CORE BRANDS",layer:"L4",perf_score:35,learn_score:37,spirit_noms:0,kpi1:0,kpi2:0,kpi3:106,academy:100,univ:0,consumer:46,tech:0},
         {name:"NATALIA ARIAS",area:"DTC - GROWTH",layer:"L5",perf_score:0,learn_score:25,spirit_noms:0,kpi1:0,kpi2:0,kpi3:0,academy:100,univ:0,consumer:0,tech:0},
-        {name:"NATALIA GOMEZ",area:"INNOVATIONS & VALUE CREATION",layer:"L4",perf_score:0,learn_score:37,spirit_noms:0,kpi1:0,kpi2:0,kpi3:0,academy:100,univ:0,consumer:46,tech:3},
+        {name:"NATALIA GOMEZ",area:"INNOVATIONS & VALUE CREATION",layer:"L4",perf_score:33,learn_score:37,spirit_noms:0,kpi1:0,kpi2:0,kpi3:99,academy:100,univ:0,consumer:46,tech:3},
         {name:"NATALIA LOPEZ",area:"PREMIUM BRANDS & HE",layer:"L5",perf_score:35,learn_score:0,spirit_noms:0,kpi1:0,kpi2:0,kpi3:106,academy:0,univ:0,consumer:0,tech:0},
         {name:"NATALIA PEREZ",area:"CULTURE & CAPABILITIES",layer:"L4",perf_score:13,learn_score:64,spirit_noms:0,kpi1:0,kpi2:40,kpi3:0,academy:100,univ:100,consumer:0,tech:56},
         {name:"NATHALIA OCAMPO",area:"PREMIUM BRANDS & HE",layer:"L5",perf_score:35,learn_score:0,spirit_noms:0,kpi1:0,kpi2:0,kpi3:106,academy:0,univ:0,consumer:0,tech:0},
